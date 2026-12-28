@@ -18,9 +18,7 @@
   "?"
 ] @operator.repeat
 
-[
-  ":"
-] @punctuation.delimiter
+":" @punctuation.delimiter
 
 [
   "("
